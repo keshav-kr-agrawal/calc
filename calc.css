@@ -1,0 +1,39 @@
+#calc {
+    border: 3px solid rgb(1, 1, 1);
+    border-radius: 10px;
+    width: 220px;
+    height: auto;        
+    resize: both;       
+    overflow: auto;    
+    background-color: antiquewhite;
+}
+
+#display {
+     margin: 10px;
+     width: 85%;
+     height: 40px;
+     border: 2px solid rgb(0, 0, 0);
+     border-radius: 5px;
+     font-size: 20px;
+}
+
+.button,.button1 {
+    width: 35px;
+    height: 35px;
+    margin: 3px;
+   
+    border-radius: 50%;
+}
+.button {
+    background-color: rgb(244, 206, 212);
+}
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px;
+}
+
+.button1 {
+    background-color: rgb(207, 74, 26);
+}
